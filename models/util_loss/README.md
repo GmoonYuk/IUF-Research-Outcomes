@@ -28,5 +28,19 @@
 - 건물별 영업 손실 지도 (HTML)
 - 산업별·건물별 손실 요약 (CSV, 선택)
 
+## 실행파일 및 자료
+
+| 구분 | 위치 |
+|---|---|
+| 실행파일 `util_loss.exe` (약 425 MB) | [Releases → util_loss-v1.0](https://github.com/Meta-Solution-outcome/MetaSolution-Research-Outcomes/releases/tag/util_loss-v1.0) · [바로 내려받기](https://github.com/Meta-Solution-outcome/MetaSolution-Research-Outcomes/releases/download/util_loss-v1.0/util_loss.exe) |
+| 실습 안내서 | [`README_Util_Loss.txt`](./README_Util_Loss.txt) |
+| 1 m DEM | [`1m_DEM/`](./1m_DEM) |
+| 최대 침수심 격자 (`MAX_H.asc`) | [`202607150000/`](./202607150000) |
+| 배수구역별 건물 정보 (shp·csv) | [`building_info/`](./building_info) |
+| 면적·산업·영업정지 일수 입력 | [`inputs/`](./inputs) |
+
+실행파일은 GitHub 파일 용량 제한(100 MB) 때문에 저장소 폴더가 아닌 Releases에 첨부되어 있습니다.
+내려받은 `util_loss.exe`를 위 폴더들과 같은 위치에 두고 `README_Util_Loss.txt`의 절차대로 실행하세요.
+
 ---
 이 문서는 초안입니다. 담당 기관에서 내용을 보완해 주세요.
