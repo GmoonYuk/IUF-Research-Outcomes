@@ -68,10 +68,6 @@ flood_predict.exe --rainfall sample_input\rain_220808.csv --output results_22080
 | 결과 예시 (최대 침수심 격자) | [`sillim/example_output/`](https://github.com/cyber-hydrology/HI-urban-flood-model/tree/main/sillim/example_output) |
 | 사용 설명 | [기관 저장소 README](https://github.com/cyber-hydrology/HI-urban-flood-model#readme) |
 
-## 연계
-
-KlimaX10m 의 예측 강수장을 강우 입력으로 연계할 예정입니다.
-
 ## 이용 조건
 
 [저장소 공통 이용 조건](../../README.md#이용-조건)을 따릅니다.
